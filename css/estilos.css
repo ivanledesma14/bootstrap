@@ -1,0 +1,141 @@
+:root {
+  --bg-profundo: #120c09;
+  --bg-barra: #0a0705;
+  --bg-panel: rgba(8, 6, 5, 0.4);
+  --acento-sol: #f2a141;
+  --acento-cobre: #c45d28;
+  --acento-mate: #4e6344;
+  --texto-crema: #f4ebe1;
+  --texto-suave: #bfa995;
+}
+
+body {
+  background-color: var(--bg-profundo);
+  background-image: linear-gradient(rgba(18, 12, 9, 0.82), rgba(18, 12, 9, 0.90)), url('../img/portada.png');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: var(--texto-crema);
+  font-family: 'Trebuchet MS', sans-serif;
+}
+
+/* Barra superior y pie de página */
+.barra-navegacion {
+  background-color: var(--bg-barra);
+  border-bottom: 2px solid var(--acento-cobre);
+}
+
+.pie-pagina {
+  background-color: var(--bg-barra);
+  border-top: 1px solid #4a2b1c;
+}
+
+/* Textos y enlaces */
+.texto-dorado {
+  color: var(--acento-sol) !important;
+}
+
+.text-secondary {
+  color: var(--texto-suave) !important;
+}
+
+.nav-link {
+  color: var(--texto-crema);
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--acento-sol) !important;
+  font-weight: bold;
+}
+
+/* Contenedor principal */
+.panel-juego {
+  background-color: var(--bg-panel) !important;
+  backdrop-filter: blur(4px);
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+}
+
+/* Caja interna de controles */
+.panel-juego .bg-dark {
+  background-color: rgba(0, 0, 0,) !important;
+  border: none !important;
+}
+
+/* Etiqueta superior (TP FINAL · PARTE 1 / 2) */
+.badge {
+  background-color: var(--acento-sol) !important;
+  color: #120c09 !important;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+/* Botón principal */
+.btn-juego {
+  background-color: var(--acento-sol);
+  color: #120c09;
+  font-weight: bold;
+  border: 2px solid var(--acento-sol);
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.btn-juego:hover {
+  background-color: var(--acento-cobre);
+  border-color: var(--texto-crema);
+  color: #ffffff;
+}
+
+/* Botón secundario */
+.btn-outline-info {
+  background-color: rgba(0, 0, 0, 0.1);
+  color: var(--acento-sol);
+  border: 1.5px solid var(--acento-cobre);
+  border-radius: 8px;
+  font-weight: bold;
+  transition: all 0.2s ease;
+}
+
+.btn-outline-info:hover {
+  background-color: var(--acento-cobre);
+  border-color: var(--texto-crema);
+  color: #ffffff;
+}
+
+/* Marco para los juegos */
+.contenedor-iframe {
+  width: 100%;
+  overflow-x: auto;
+  display: flex;
+  justify-content: center;
+}
+
+.marco-canvas {
+  border: 2px solid var(--acento-cobre);
+  border-radius: 8px;
+  background-color: #050505;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.8);
+  display: block;
+}
+
+/* Fotos del equipo */
+.foto-equipo {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.75);
+  flex-shrink: 0;
+}
+
+/* Logo en la barra de navegación */
+.logo-navbar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1.5px solid var(--acento-cobre);
+}
